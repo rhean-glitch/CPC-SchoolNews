@@ -1,14 +1,24 @@
-import { Footer } from "@/components/common/footer";
-import { Header } from "@/components/common/header";
+import { Header } from "@/components/common/Header";
+import { Footer } from "@/components/common/Footer";
 
-export default function AboutPage() {
+export default function About() {
   return (
     <>
       <Header />
-      <main>
-        <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">About Me</section>
+
+      <main className="max-w-5xl mx-auto px-6 py-20 min-h-screen">
+        <h1 className="text-4xl font-bold text-gray-900">
+          About
+        </h1>
+
+        <p className="mt-6 text-gray-600 leading-8">
+          The School News & Volunteer Portal is designed to keep students
+          informed with the latest campus news while encouraging participation
+          in volunteer activities and school events.
+        </p>
       </main>
+
       <Footer />
     </>
-  )
+  );
 }
